@@ -111,7 +111,3 @@ List endpoints accept a flexible filter body:
 ```
 
 Supported operations: `Equal`, `NotEqual`, `GreaterThan`, `LessThan`, `Contains`, `Include`, `Exclude`.
-
-## License
-
-This project is licensed under the MIT License.
