@@ -1,6 +1,17 @@
+<div align="center">
+
 # AliyaArticle API
 
-A RESTful backend for an article and blogging platform, built with **ASP.NET Core (.NET 9)** and **Clean Architecture**.
+**A RESTful backend for articles and blogging, built with Clean Architecture.**
+
+![.NET](https://img.shields.io/badge/.NET-9-512BD4?logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-Web_API-2563EB?logo=dotnet&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-EF_Core-0F766E?logo=sqlite&logoColor=white)
+![JWT](https://img.shields.io/badge/Auth-JWT-DB2777?logo=jsonwebtokens&logoColor=white)
+![MediatR](https://img.shields.io/badge/MediatR-CQRS-D97706)
+![Swagger](https://img.shields.io/badge/Docs-Swagger_%2B_Scalar-4D7C0F?logo=swagger&logoColor=white)
+
+</div>
 
 ## Features
 
